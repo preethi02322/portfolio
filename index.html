@@ -1,0 +1,249 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Varaganti Preethi | Portfolio</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header">
+    <nav class="nav container">
+      <a href="#hero" class="logo">Varaganti Preethi</a>
+      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
+        &#9776;
+      </button>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#about">About</a></li>
+        <li><a href="#skills">Skills</a></li>
+        <li><a href="#experience">Experience</a></li>
+        <li><a href="#projects">Projects</a></li>
+        <li><a href="#education">Education</a></li>
+        <li><a href="#contact">Contact</a></li>
+        <li>
+          <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode">
+            Dark Mode
+          </button>
+        </li>
+      </ul>
+    </nav>
+  </header>
+
+  <main>
+    <section id="hero" class="hero">
+      <div class="container hero-content">
+        <p class="hero-tag">Software Developer &amp; CSE Graduate</p>
+        <h1>Hi, I'm <span>Varaganti Preethi</span></h1>
+        <p class="hero-subtitle">
+          Graduate with hands-on experience in programming, full-stack development, SQL, and database management.
+          Passionate about building practical software solutions and learning new technologies.
+        </p>
+        <div class="hero-actions">
+          <a href="#projects" class="btn btn-primary">View Projects</a>
+          <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="about" class="section">
+      <div class="container">
+        <h2 class="section-title">About Me</h2>
+        <div class="card">
+          <p>
+            I am a Computer Science and Engineering graduate with hands-on experience in programming,
+            full-stack development, SQL, and database management. I bring strong problem-solving and
+            analytical abilities, and I am seeking an entry-level IT role to contribute my technical
+            skills while growing professionally.
+          </p>
+          <div class="languages-list">
+            <strong>Languages:</strong>
+            <span>English</span>
+            <span>Hindi</span>
+            <span>Telugu</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="skills" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Technical Skills</h2>
+        <div class="skills-grid">
+          <div class="card skill-card">
+            <h3>Programming</h3>
+            <div class="tags">
+              <span class="tag">Java</span>
+            </div>
+          </div>
+          <div class="card skill-card">
+            <h3>Web Technologies</h3>
+            <div class="tags">
+              <span class="tag">HTML</span>
+              <span class="tag">CSS</span>
+              <span class="tag">JavaScript</span>
+            </div>
+          </div>
+          <div class="card skill-card">
+            <h3>Databases</h3>
+            <div class="tags">
+              <span class="tag">MySQL</span>
+              <span class="tag">PostgreSQL</span>
+              <span class="tag">SQLite</span>
+            </div>
+          </div>
+          <div class="card skill-card">
+            <h3>Backend &amp; APIs</h3>
+            <div class="tags">
+              <span class="tag">FastAPI</span>
+              <span class="tag">Flask</span>
+              <span class="tag">REST APIs</span>
+              <span class="tag">SQLAlchemy</span>
+            </div>
+          </div>
+          <div class="card skill-card">
+            <h3>Tools</h3>
+            <div class="tags">
+              <span class="tag">Git</span>
+              <span class="tag">VS Code</span>
+              <span class="tag">MS Excel</span>
+              <span class="tag">MS Word</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="experience" class="section">
+      <div class="container">
+        <h2 class="section-title">Experience</h2>
+        <div class="card timeline-card">
+          <div class="card-header">
+            <div>
+              <h3>Software Development Intern</h3>
+              <p class="company">Infosys Springboard</p>
+            </div>
+            <span class="date-badge">Jun 2026 – Aug 2026</span>
+          </div>
+          <ul class="bullet-list">
+            <li>
+              Developed a research collaboration management platform using Python, FastAPI, PostgreSQL,
+              and SQLAlchemy to manage researcher profiles, publications, conferences, projects,
+              citations, and institutional data.
+            </li>
+            <li>
+              Engineered REST APIs and implemented role-based access control (RBAC), along with search,
+              filtering, reporting, and analytics features to improve research data management and collaboration.
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="projects" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Projects</h2>
+        <div class="projects-grid">
+          <article class="card project-card">
+            <div class="project-header">
+              <h3>Hemo Connect</h3>
+              <span class="project-type">Web Application</span>
+            </div>
+            <ul class="bullet-list">
+              <li>
+                Developed a web-based platform connecting donors, recipients, hospitals, and blood banks
+                with donor registration, blood search, request handling, and hospital inventory management.
+              </li>
+              <li>
+                Designed workflows to improve efficiency, reduce errors, and provide transparent
+                management of blood donation processes.
+              </li>
+            </ul>
+          </article>
+
+          <article class="card project-card">
+            <div class="project-header">
+              <h3>Harvest Metrics</h3>
+              <span class="project-type">Python &bull; Flask &bull; SQLite &bull; HTML/CSS/JS</span>
+            </div>
+            <ul class="bullet-list">
+              <li>
+                Developed an agriculture-focused web application for collecting, managing, and analyzing
+                farm-related metrics to support data-driven decision-making.
+              </li>
+              <li>
+                Implemented backend functionality and database integration for storing and retrieving
+                application data through a user-friendly interface.
+              </li>
+            </ul>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section id="education" class="section">
+      <div class="container">
+        <h2 class="section-title">Education &amp; Certifications</h2>
+        <div class="two-col-grid">
+          <div class="card">
+            <h3>Education</h3>
+            <div class="edu-item">
+              <h4>Malla Reddy College of Engineering &amp; Technology</h4>
+              <p>B.Tech (CSE) &bull; CGPA: 8.91</p>
+              <span class="edu-year">2026</span>
+            </div>
+            <div class="edu-item">
+              <h4>Sri Chaitanya Junior Kalasala</h4>
+              <p>Intermediate (MPC) &bull; 87.8%</p>
+              <span class="edu-year">2022</span>
+            </div>
+            <div class="edu-item">
+              <h4>Geeta High School</h4>
+              <p>Class X (SSC) &bull; GPA: 10/10</p>
+              <span class="edu-year">2020</span>
+            </div>
+          </div>
+
+          <div class="card">
+            <h3>Certifications</h3>
+            <ul class="bullet-list">
+              <li>CCNA: Introduction to Networks</li>
+              <li>Prompt Engineering</li>
+              <li>Python for Data Science</li>
+              <li>HTML5</li>
+              <li>SQL &amp; Relational Databases</li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section section-alt">
+      <div class="container">
+        <h2 class="section-title">Contact</h2>
+        <div class="card contact-card">
+          <p>Feel free to reach out for entry-level IT opportunities or collaborations.</p>
+          <div class="contact-links">
+            <a href="mailto:preethivaraganti@gmail.com" class="contact-item">
+              <strong>Email:</strong> preethivaraganti@gmail.com
+            </a>
+            <a href="tel:+919912480304" class="contact-item">
+              <strong>Phone:</strong> +91 99124 80304
+            </a>
+            <a href="https://www.linkedin.com/in/varagantipreethi485229319/" target="_blank" rel="noopener noreferrer" class="contact-item">
+              <strong>LinkedIn:</strong> linkedin.com/in/varagantipreethi485229319/
+            </a>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>&copy; <span id="year"></span> Varaganti Preethi. All rights reserved.</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
