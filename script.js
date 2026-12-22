@@ -87,6 +87,20 @@ document.querySelectorAll(".copy-btn[data-copy]").forEach((btn) => {
   });
 });
 
+// Interactive Hiring Intent Pills
+const intentBtns = document.querySelectorAll("#intentPills .intent-btn");
+const intentNote = document.getElementById("intentNote");
+const senderSubject = document.getElementById("senderSubject");
+
+intentBtns.forEach((btn) => {
+  btn.addEventListener("click", () => {
+    intentBtns.forEach((b) => b.classList.remove("active"));
+    btn.classList.add("active");
+    if (intentNote) intentNote.textContent = btn.dataset.note;
+    if (senderSubject) senderSubject.value = btn.dataset.subject;
+  });
+});
+
 // Contact Form
 const contactForm = document.getElementById("contactForm");
 const formStatus = document.getElementById("formStatus");

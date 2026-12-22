@@ -294,7 +294,21 @@
       <section id="contact" class="section reveal">
         <div class="sec-title-row">
           <span class="sec-num">05</span>
-          <h2>Get In Touch</h2>
+          <h2>Let's Work Together</h2>
+        </div>
+
+        <div class="hire-banner">
+          <div class="hire-banner-text">
+            <span class="hire-pill"><span class="status-dot"></span> Available Immediately</span>
+            <h3>Looking for a dedicated Software Developer?</h3>
+            <p>Select what you're hiring for and send a message directly—I'll respond promptly.</p>
+          </div>
+          <div class="intent-pills" id="intentPills">
+            <button type="button" class="intent-btn active" data-subject="Full-Time SDE / IT Role Inquiry" data-note="Ready to contribute in Python, FastAPI, Flask, SQL & Full-Stack Web.">Full-Time Role</button>
+            <button type="button" class="intent-btn" data-subject="Backend / API Development Opportunity" data-note="Experienced in REST APIs, RBAC, PostgreSQL & SQLAlchemy.">Backend / API</button>
+            <button type="button" class="intent-btn" data-subject="Project Collaboration" data-note="Open to building impactful web apps and data-driven tools.">Collaboration</button>
+          </div>
+          <p class="intent-note" id="intentNote">Ready to contribute in Python, FastAPI, Flask, SQL &amp; Full-Stack Web.</p>
         </div>
 
         <div class="contact-strip">
@@ -323,10 +337,12 @@
           </div>
 
           <form class="msg-form" id="contactForm">
-            <input type="text" id="senderName" placeholder="Your Name *" required />
-            <input type="email" id="senderEmail" placeholder="Your Email *" required />
-            <input type="text" id="senderSubject" placeholder="Subject *" required />
-            <textarea id="senderMessage" rows="3" placeholder="Message..." required></textarea>
+            <div class="form-grid-2">
+              <input type="text" id="senderName" placeholder="Your Name *" required />
+              <input type="email" id="senderEmail" placeholder="Your Email *" required />
+            </div>
+            <input type="text" id="senderSubject" value="Full-Time SDE / IT Role Inquiry" placeholder="Subject *" required />
+            <textarea id="senderMessage" rows="3" placeholder="Tell me about the role or project..." required></textarea>
             <button type="submit" class="btn btn-coral">Send Message &rarr;</button>
             <p class="form-status" id="formStatus" aria-live="polite"></p>
           </form>
