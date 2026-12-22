@@ -1,543 +1,342 @@
 <!DOCTYPE html>
-<html lang="en" data-theme="light">
+<html lang="en" data-theme="dark">
 <head>
   <meta charset="UTF-8" />
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Varaganti Preethi | Software Developer</title>
   <link rel="preconnect" href="https://fonts.googleapis.com" />
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
-  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:ital,opsz,wght@0,9..40,400..700;1,9..40,400..700&family=IBM+Plex+Mono:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet" />
   <link rel="stylesheet" href="styles.css" />
 </head>
 <body>
-  <!-- Scroll Progress Bar -->
   <div class="scroll-progress" id="scrollProgress" aria-hidden="true"></div>
 
-  <!-- Floating Glassmorphic Navbar -->
-  <header class="site-header" id="siteHeader">
-    <nav class="nav container">
-      <a href="#hero" class="logo">
-        <span class="logo-badge">VP</span>
-        <span class="logo-text">Preethi</span>
-      </a>
-
-      <ul class="nav-links" id="navLinks">
-        <li><a href="#hero">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#projects">Projects</a></li>
-        <li><a href="#journey">Journey</a></li>
-        <li><a href="#contact">Contact</a></li>
-      </ul>
-
-      <div class="nav-actions">
-        <button class="cmd-trigger" id="cmdTrigger" aria-label="Open quick search">
-          <span>Quick Search</span>
-          <kbd>Ctrl K</kbd>
-        </button>
-        <button class="theme-toggle" id="themeToggle" aria-label="Toggle dark mode" title="Toggle theme">
-          <span class="theme-icon" id="themeIcon">&#9790;</span>
-        </button>
-        <a href="#contact" class="btn btn-primary btn-sm nav-cta">Hire Me</a>
-        <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
-          &#9776;
-        </button>
-      </div>
-    </nav>
+  <!-- Mobile Top Bar -->
+  <header class="mobile-header">
+    <a href="#intro" class="mobile-brand">Varaganti Preethi</a>
+    <div class="mobile-actions">
+      <button class="icon-btn" id="themeToggleMobile" aria-label="Toggle theme">&#9728;</button>
+      <button class="icon-btn" id="menuToggle" aria-label="Toggle menu">&#9776;</button>
+    </div>
   </header>
 
-  <main>
-    <!-- Hero Section -->
-    <section id="hero" class="hero">
-      <div class="hero-orb hero-orb-1" aria-hidden="true"></div>
-      <div class="hero-orb hero-orb-2" aria-hidden="true"></div>
-
-      <div class="container hero-grid">
-        <div class="hero-left reveal">
-          <div class="availability-pill">
-            <span class="pulse-dot"></span>
-            <span>Open to Entry-Level IT &amp; SDE Roles</span>
-          </div>
-
-          <h1 class="hero-title">
-            Hi, I'm<br />
-            <span class="gradient-name">Varaganti Preethi</span>
-          </h1>
-
-          <div class="role-rotator">
-            <span class="role-prefix">Building as</span>
-            <span class="role-badge" id="roleBadge">Software Developer</span>
-          </div>
-
-          <p class="hero-subtitle">
-            Computer Science &amp; Engineering graduate with hands-on experience in
-            <strong>Python</strong>, <strong>FastAPI</strong>, <strong>Flask</strong>, and
-            <strong>SQL</strong>. Passionate about designing clean REST APIs, relational
-            databases, and practical full-stack web applications.
-          </p>
-
-          <div class="hero-actions">
-            <a href="#projects" class="btn btn-primary">Explore My Work &rarr;</a>
-            <a href="#contact" class="btn btn-secondary">Let's Connect &#10022;</a>
-          </div>
-
-          <div class="quick-links">
-            <a href="https://www.linkedin.com/in/varagantipreethi485229319/" target="_blank" rel="noopener noreferrer" class="quick-pill">
-              LinkedIn &#8599;
-            </a>
-            <a href="mailto:preethivaraganti@gmail.com" class="quick-pill">
-              preethivaraganti@gmail.com
-            </a>
-            <a href="tel:+919912480304" class="quick-pill">
-              +91 99124 80304
-            </a>
-          </div>
+  <div class="app-shell">
+    <!-- Left Sticky Sidebar -->
+    <aside class="sidebar" id="sidebar">
+      <div class="sidebar-top">
+        <div class="avatar-ring">
+          <span>VP</span>
         </div>
+        <h1 class="sidebar-name">Varaganti Preethi</h1>
+        <p class="sidebar-role">Software Developer &amp; CSE Graduate</p>
+        <p class="sidebar-loc">Hyderabad, India &bull; B.Tech CGPA 8.91</p>
 
-        <!-- Bento Profile Summary Card -->
-        <aside class="hero-right reveal">
-          <div class="bento-profile-card">
-            <div class="profile-top">
-              <div class="profile-avatar">VP</div>
-              <div>
-                <h2 class="profile-name">Varaganti Preethi</h2>
-                <p class="profile-loc">Hyderabad, India &bull; B.Tech CSE</p>
-              </div>
-              <span class="year-pill">2022–2026</span>
-            </div>
-
-            <div class="metrics-row">
-              <div class="metric-tile">
-                <span class="metric-val">8.91</span>
-                <span class="metric-lbl">B.Tech CGPA</span>
-              </div>
-              <div class="metric-tile">
-                <span class="metric-val">10/10</span>
-                <span class="metric-lbl">Class X GPA</span>
-              </div>
-              <div class="metric-tile">
-                <span class="metric-val">3+</span>
-                <span class="metric-lbl">Full-Stack Apps</span>
-              </div>
-            </div>
-
-            <div class="stack-pills">
-              <span class="mono-pill">Python</span>
-              <span class="mono-pill">FastAPI</span>
-              <span class="mono-pill">Flask</span>
-              <span class="mono-pill">PostgreSQL</span>
-              <span class="mono-pill">SQLAlchemy</span>
-              <span class="mono-pill">Java</span>
-              <span class="mono-pill">JavaScript</span>
-            </div>
-
-            <div class="profile-footer">
-              <span class="mono-hint">Press <kbd>Ctrl K</kbd> to jump</span>
-              <a href="#journey" class="profile-link">View Journey &rarr;</a>
-            </div>
-          </div>
-        </aside>
-      </div>
-    </section>
-
-    <!-- About & Credentials (Asymmetric 2-Column Bento) -->
-    <section id="about" class="section">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">ABOUT</span>
-          <h2 class="section-title">Background &amp; Credentials</h2>
-        </div>
-
-        <div class="about-bento">
-          <!-- Interactive 3-Tab Narrative Card -->
-          <div class="card about-tabs-card reveal">
-            <div class="tab-bar" role="tablist">
-              <button class="tab-btn active" data-tab="journey" role="tab" aria-selected="true">Journey</button>
-              <button class="tab-btn" data-tab="strengths" role="tab" aria-selected="false">Strengths</button>
-              <button class="tab-btn" data-tab="goal" role="tab" aria-selected="false">Career Goal</button>
-            </div>
-            <div class="tab-content" id="aboutTabContent">
-              <p>
-                I am a Computer Science and Engineering graduate from Malla Reddy College of Engineering
-                &amp; Technology (CGPA 8.91). Through my internship at <strong>Infosys Springboard</strong>
-                and academic projects like <strong>Hemo Connect</strong> and <strong>Harvest Metrics</strong>,
-                I've built end-to-end web applications backed by relational databases and clean APIs.
-              </p>
-              <div class="languages-row">
-                <span class="lang-label">Languages:</span>
-                <span class="mono-pill">English</span>
-                <span class="mono-pill">Hindi</span>
-                <span class="mono-pill">Telugu</span>
-              </div>
-            </div>
-          </div>
-
-          <!-- Credentials Card -->
-          <div class="card credentials-card reveal">
-            <h3>Quick Credentials</h3>
-            <div class="cred-list">
-              <div class="cred-row">
-                <span class="cred-key">Degree</span>
-                <span class="cred-val">B.Tech CSE (8.91 CGPA)</span>
-              </div>
-              <div class="cred-row">
-                <span class="cred-key">Internship</span>
-                <span class="cred-val">Infosys Springboard</span>
-              </div>
-              <div class="cred-row">
-                <span class="cred-key">Certifications</span>
-                <span class="cred-val">CCNA, Python, SQL, HTML5</span>
-              </div>
-            </div>
-            <a href="#contact" class="btn btn-primary btn-full">Let's Connect &rarr;</a>
-          </div>
+        <div class="sidebar-status">
+          <span class="status-dot"></span>
+          <span>Open to Entry-Level IT / SDE</span>
         </div>
       </div>
-    </section>
 
-    <!-- Skills Section with Filter + Live Insight Bar -->
-    <section id="skills" class="section section-alt">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">SKILLS</span>
-          <h2 class="section-title">Technical Toolkit</h2>
-          <p class="section-desc">Click any skill card to see how I've applied it in real projects.</p>
-        </div>
+      <nav class="sidebar-nav" id="sidebarNav">
+        <a href="#intro" class="nav-item active">01. Overview</a>
+        <a href="#skills" class="nav-item">02. Tech Stack</a>
+        <a href="#projects" class="nav-item">03. Projects</a>
+        <a href="#background" class="nav-item">04. Experience &amp; Edu</a>
+        <a href="#contact" class="nav-item">05. Contact</a>
+      </nav>
 
-        <div class="filter-bar reveal" id="skillFilters">
-          <button class="filter-pill active" data-filter="all">All</button>
-          <button class="filter-pill" data-filter="backend">Backend &amp; APIs</button>
-          <button class="filter-pill" data-filter="database">Databases</button>
-          <button class="filter-pill" data-filter="web">Web &amp; Languages</button>
-          <button class="filter-pill" data-filter="tools">Tools</button>
+      <div class="sidebar-footer">
+        <div class="sidebar-links">
+          <a href="https://www.linkedin.com/in/varagantipreethi485229319/" target="_blank" rel="noopener noreferrer">LinkedIn &#8599;</a>
+          <a href="mailto:preethivaraganti@gmail.com">Email &#8599;</a>
         </div>
-
-        <div class="skills-grid reveal" id="skillsGrid">
-          <button class="skill-card" data-category="backend" data-insight="FastAPI: Built REST APIs with RBAC, search, and analytics at Infosys Springboard.">
-            <span class="skill-cat">Backend</span>
-            <h3>FastAPI</h3>
-          </button>
-          <button class="skill-card" data-category="backend" data-insight="Flask: Powered the backend and data-collection routes for Harvest Metrics.">
-            <span class="skill-cat">Backend</span>
-            <h3>Flask</h3>
-          </button>
-          <button class="skill-card" data-category="backend" data-insight="REST APIs: Designed role-based endpoints for research collaboration &amp; blood-bank workflows.">
-            <span class="skill-cat">Architecture</span>
-            <h3>REST APIs</h3>
-          </button>
-          <button class="skill-card" data-category="backend" data-insight="SQLAlchemy: Modeled researcher profiles, publications, citations, and institutional data.">
-            <span class="skill-cat">ORM</span>
-            <h3>SQLAlchemy</h3>
-          </button>
-          <button class="skill-card" data-category="database" data-insight="PostgreSQL: Primary relational database for the Infosys Springboard research platform.">
-            <span class="skill-cat">Database</span>
-            <h3>PostgreSQL</h3>
-          </button>
-          <button class="skill-card" data-category="database" data-insight="MySQL: Used for structured relational schemas, joins, and query optimization.">
-            <span class="skill-cat">Database</span>
-            <h3>MySQL</h3>
-          </button>
-          <button class="skill-card" data-category="database" data-insight="SQLite: Lightweight embedded database for Harvest Metrics farm data storage.">
-            <span class="skill-cat">Database</span>
-            <h3>SQLite</h3>
-          </button>
-          <button class="skill-card" data-category="web" data-insight="Java: Core object-oriented programming and data structures foundation.">
-            <span class="skill-cat">Language</span>
-            <h3>Java</h3>
-          </button>
-          <button class="skill-card" data-category="web" data-insight="HTML / CSS / JS: Built responsive UIs for Hemo Connect and Harvest Metrics.">
-            <span class="skill-cat">Frontend</span>
-            <h3>HTML, CSS &amp; JS</h3>
-          </button>
-          <button class="skill-card" data-category="tools" data-insight="Git &amp; VS Code: Daily version control, branching, and full-stack development workflow.">
-            <span class="skill-cat">Workflow</span>
-            <h3>Git &amp; VS Code</h3>
-          </button>
-        </div>
-
-        <div class="skill-insight-bar reveal" id="skillInsightBar">
-          <span class="insight-badge">Insight</span>
-          <p id="skillInsightText">Select a skill above to view where I've used it.</p>
-        </div>
+        <button class="theme-pill" id="themeToggle">
+          <span id="themeIcon">&#9728;</span>
+          <span id="themeLabel">Light Mode</span>
+        </button>
       </div>
-    </section>
+    </aside>
 
-    <!-- Projects Section with Architecture Stepper + Filterable Grid -->
-    <section id="projects" class="section">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">PROJECTS</span>
-          <h2 class="section-title">Featured Work &amp; Architecture</h2>
+    <!-- Right Main Content -->
+    <main class="main-content">
+      <!-- Intro Section -->
+      <section id="intro" class="section intro-section reveal">
+        <span class="kicker">PORTFOLIO // 2026</span>
+        <h2 class="intro-headline">
+          Building <span class="accent-gradient">Reliable Backends</span> &amp;
+          Clean Full-Stack Web Apps.
+        </h2>
+        <p class="intro-lead">
+          Computer Science &amp; Engineering graduate with hands-on experience in
+          <strong>Python</strong>, <strong>FastAPI</strong>, <strong>Flask</strong>, and
+          <strong>PostgreSQL</strong>. Passionate about designing structured REST APIs,
+          role-based access control, and data-driven web applications.
+        </p>
+
+        <div class="intro-cta">
+          <a href="#projects" class="btn btn-coral">View Case Studies &rarr;</a>
+          <a href="#contact" class="btn btn-outline">Get in Touch</a>
         </div>
 
-        <!-- Interactive 4-Step Architecture Stepper -->
-        <div class="card stepper-card reveal">
-          <div class="stepper-header">
-            <div>
-              <span class="mono-pill accent">Infosys Springboard Architecture</span>
-              <h3>Research Collaboration Platform Pipeline</h3>
-            </div>
-            <span class="step-counter" id="stepCounter">Step 1 of 4</span>
+        <div class="stats-strip">
+          <div class="stat-box">
+            <span class="stat-num">8.91</span>
+            <span class="stat-desc">B.Tech CSE CGPA</span>
           </div>
-
-          <div class="stepper-grid" id="stepperGrid">
-            <button class="step-btn active" data-step="0">
-              <span class="step-num">01</span>
-              <span class="step-name">RBAC &amp; Auth</span>
-            </button>
-            <button class="step-btn" data-step="1">
-              <span class="step-num">02</span>
-              <span class="step-name">FastAPI Layer</span>
-            </button>
-            <button class="step-btn" data-step="2">
-              <span class="step-num">03</span>
-              <span class="step-name">SQLAlchemy ORM</span>
-            </button>
-            <button class="step-btn" data-step="3">
-              <span class="step-num">04</span>
-              <span class="step-name">Analytics &amp; Search</span>
-            </button>
+          <div class="stat-box">
+            <span class="stat-num">10/10</span>
+            <span class="stat-desc">Class X GPA</span>
           </div>
-
-          <div class="stepper-detail" id="stepperDetail">
-            Role-Based Access Control (RBAC) ensures researchers, reviewers, and institutional admins only access authorized endpoints and records.
+          <div class="stat-box">
+            <span class="stat-num">3+</span>
+            <span class="stat-desc">Full-Stack Projects</span>
+          </div>
+          <div class="stat-box">
+            <span class="stat-num">5</span>
+            <span class="stat-desc">Certifications</span>
           </div>
         </div>
+      </section>
 
-        <!-- Filterable Project Cards -->
-        <div class="filter-bar reveal" id="projectFilters">
-          <button class="filter-pill active" data-filter="all">All Projects</button>
-          <button class="filter-pill" data-filter="backend">Backend &amp; APIs</button>
-          <button class="filter-pill" data-filter="fullstack">Full-Stack Web</button>
+      <!-- Skills Matrix -->
+      <section id="skills" class="section reveal">
+        <div class="sec-title-row">
+          <span class="sec-num">02</span>
+          <h2>Technical Stack</h2>
         </div>
 
-        <div class="projects-grid reveal" id="projectsGrid">
-          <article class="card project-card" data-category="backend">
-            <div class="project-banner banner-emerald">
-              <span class="project-tag">Infosys Springboard</span>
-              <span class="project-year">2026</span>
+        <div class="stack-matrix">
+          <div class="matrix-card">
+            <h3>Backend &amp; APIs</h3>
+            <div class="chip-wrap">
+              <span class="chip">Python</span>
+              <span class="chip">FastAPI</span>
+              <span class="chip">Flask</span>
+              <span class="chip">REST APIs</span>
+              <span class="chip">SQLAlchemy</span>
             </div>
-            <div class="project-body">
-              <h3>Research Collaboration Platform</h3>
-              <p class="project-summary">
-                Full-featured backend platform managing researcher profiles, publications, conferences, projects, and citations.
-              </p>
-              <div class="stack-pills">
-                <span class="mono-pill">Python</span>
-                <span class="mono-pill">FastAPI</span>
-                <span class="mono-pill">PostgreSQL</span>
-                <span class="mono-pill">SQLAlchemy</span>
-              </div>
-              <div class="project-actions">
-                <button class="btn-link details-btn" data-project="research">View Details &rarr;</button>
-              </div>
-            </div>
-          </article>
+          </div>
 
-          <article class="card project-card" data-category="fullstack">
-            <div class="project-banner banner-amber">
-              <span class="project-tag">Web Application</span>
-              <span class="project-year">Healthcare</span>
+          <div class="matrix-card">
+            <h3>Databases</h3>
+            <div class="chip-wrap">
+              <span class="chip">PostgreSQL</span>
+              <span class="chip">MySQL</span>
+              <span class="chip">SQLite</span>
             </div>
-            <div class="project-body">
-              <h3>Hemo Connect</h3>
-              <p class="project-summary">
-                Platform connecting donors, recipients, hospitals, and blood banks with real-time blood search and inventory workflows.
-              </p>
-              <div class="stack-pills">
-                <span class="mono-pill">HTML/CSS</span>
-                <span class="mono-pill">JavaScript</span>
-                <span class="mono-pill">SQL</span>
-              </div>
-              <div class="project-actions">
-                <button class="btn-link details-btn" data-project="hemo">View Details &rarr;</button>
-              </div>
-            </div>
-          </article>
+          </div>
 
-          <article class="card project-card" data-category="fullstack">
-            <div class="project-banner banner-teal">
-              <span class="project-tag">Agri-Tech Web App</span>
-              <span class="project-year">Analytics</span>
+          <div class="matrix-card">
+            <h3>Frontend &amp; Languages</h3>
+            <div class="chip-wrap">
+              <span class="chip">Java</span>
+              <span class="chip">HTML5</span>
+              <span class="chip">CSS3</span>
+              <span class="chip">JavaScript</span>
             </div>
-            <div class="project-body">
-              <h3>Harvest Metrics</h3>
-              <p class="project-summary">
-                Agriculture-focused web application for collecting, managing, and analyzing farm metrics to support data-driven decisions.
-              </p>
-              <div class="stack-pills">
-                <span class="mono-pill">Python</span>
-                <span class="mono-pill">Flask</span>
-                <span class="mono-pill">SQLite</span>
-                <span class="mono-pill">JS</span>
-              </div>
-              <div class="project-actions">
-                <button class="btn-link details-btn" data-project="harvest">View Details &rarr;</button>
-              </div>
+          </div>
+
+          <div class="matrix-card">
+            <h3>Tools &amp; Spoken</h3>
+            <div class="chip-wrap">
+              <span class="chip">Git</span>
+              <span class="chip">VS Code</span>
+              <span class="chip">MS Excel</span>
+              <span class="chip">English / Hindi / Telugu</span>
             </div>
-          </article>
+          </div>
         </div>
-      </div>
-    </section>
+      </section>
 
-    <!-- Journey: Experience, Education & Certifications -->
-    <section id="journey" class="section section-alt">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">JOURNEY</span>
-          <h2 class="section-title">Experience &amp; Education</h2>
+      <!-- Projects Case Studies -->
+      <section id="projects" class="section reveal">
+        <div class="sec-title-row">
+          <span class="sec-num">03</span>
+          <h2>Featured Projects</h2>
         </div>
 
-        <div class="timeline reveal">
-          <div class="timeline-item">
-            <div class="timeline-dot"></div>
-            <div class="card timeline-card">
-              <div class="card-header">
-                <div>
-                  <h3>Software Development Intern</h3>
-                  <p class="company">Infosys Springboard</p>
-                </div>
-                <span class="date-badge">Jun 2026 – Aug 2026</span>
-              </div>
-              <ul class="bullet-list">
-                <li>Developed a research collaboration management platform using Python, FastAPI, PostgreSQL, and SQLAlchemy.</li>
-                <li>Engineered REST APIs with role-based access control (RBAC), search, filtering, reporting, and analytics.</li>
+        <div class="case-list">
+          <article class="case-card">
+            <div class="case-top">
+              <span class="case-badge">Infosys Springboard &bull; 2026</span>
+              <h3>Research Collaboration Management Platform</h3>
+            </div>
+            <p class="case-desc">
+              Backend platform managing researcher profiles, publications, conferences, projects, citations, and institutional data.
+            </p>
+            <div class="chip-wrap">
+              <span class="chip">Python</span>
+              <span class="chip">FastAPI</span>
+              <span class="chip">PostgreSQL</span>
+              <span class="chip">SQLAlchemy</span>
+              <span class="chip">RBAC</span>
+            </div>
+            <button class="expand-btn" data-target="det-research">Show Architecture &amp; Impact +</button>
+            <div class="case-details" id="det-research">
+              <ul>
+                <li>Engineered REST APIs with role-based access control (RBAC) for secure multi-role workflows.</li>
+                <li>Implemented search, filtering, reporting, and analytics endpoints to streamline research data management.</li>
               </ul>
             </div>
-          </div>
+          </article>
 
-          <div class="timeline-item">
-            <div class="timeline-dot"></div>
-            <div class="card timeline-card">
-              <div class="card-header">
-                <div>
-                  <h3>B.Tech in Computer Science &amp; Engineering</h3>
-                  <p class="company">Malla Reddy College of Engineering &amp; Technology</p>
-                </div>
-                <span class="date-badge">2022 – 2026 &bull; CGPA: 8.91</span>
+          <article class="case-card">
+            <div class="case-top">
+              <span class="case-badge">Healthcare Web App</span>
+              <h3>Hemo Connect</h3>
+            </div>
+            <p class="case-desc">
+              Web-based platform connecting donors, recipients, hospitals, and blood banks with real-time blood search and inventory management.
+            </p>
+            <div class="chip-wrap">
+              <span class="chip">HTML</span>
+              <span class="chip">CSS</span>
+              <span class="chip">JavaScript</span>
+              <span class="chip">SQL</span>
+            </div>
+            <button class="expand-btn" data-target="det-hemo">Show Architecture &amp; Impact +</button>
+            <div class="case-details" id="det-hemo">
+              <ul>
+                <li>Built donor registration, blood availability search, request handling, and hospital inventory workflows.</li>
+                <li>Designed transparent processes to reduce manual errors and improve response efficiency.</li>
+              </ul>
+            </div>
+          </article>
+
+          <article class="case-card">
+            <div class="case-top">
+              <span class="case-badge">Agri-Tech Analytics</span>
+              <h3>Harvest Metrics</h3>
+            </div>
+            <p class="case-desc">
+              Agriculture-focused web application for collecting, managing, and analyzing farm-related metrics to support data-driven decisions.
+            </p>
+            <div class="chip-wrap">
+              <span class="chip">Python</span>
+              <span class="chip">Flask</span>
+              <span class="chip">SQLite</span>
+              <span class="chip">HTML/CSS/JS</span>
+            </div>
+            <button class="expand-btn" data-target="det-harvest">Show Architecture &amp; Impact +</button>
+            <div class="case-details" id="det-harvest">
+              <ul>
+                <li>Implemented Flask backend routes and SQLite database integration for storing and retrieving farm metrics.</li>
+                <li>Created a clean, user-friendly interface for tracking agricultural data.</li>
+              </ul>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Experience & Education 2-Column Split -->
+      <section id="background" class="section reveal">
+        <div class="sec-title-row">
+          <span class="sec-num">04</span>
+          <h2>Experience &amp; Education</h2>
+        </div>
+
+        <div class="split-grid">
+          <div class="panel-card">
+            <h3 class="panel-heading">Experience</h3>
+            <div class="exp-block">
+              <div class="exp-head">
+                <h4>Software Development Intern</h4>
+                <span class="mono-date">Jun 2026 – Aug 2026</span>
               </div>
+              <p class="exp-org">Infosys Springboard</p>
+              <ul class="exp-list">
+                <li>Built a research collaboration platform using Python, FastAPI, PostgreSQL, and SQLAlchemy.</li>
+                <li>Engineered REST APIs with RBAC, search, filtering, reporting, and analytics.</li>
+              </ul>
+            </div>
+
+            <h3 class="panel-heading mt-lg">Certifications</h3>
+            <div class="chip-wrap">
+              <span class="chip">CCNA: Intro to Networks</span>
+              <span class="chip">Prompt Engineering</span>
+              <span class="chip">Python for Data Science</span>
+              <span class="chip">HTML5</span>
+              <span class="chip">SQL &amp; Relational Databases</span>
             </div>
           </div>
 
-          <div class="timeline-item">
-            <div class="timeline-dot"></div>
-            <div class="card timeline-card">
-              <div class="card-header">
+          <div class="panel-card">
+            <h3 class="panel-heading">Education</h3>
+            <div class="edu-block">
+              <div class="edu-row">
                 <div>
-                  <h3>Intermediate (MPC) &amp; Class X (SSC)</h3>
-                  <p class="company">Sri Chaitanya Junior Kalasala (87.8%) &bull; Geeta High School (10/10 GPA)</p>
+                  <h4>Malla Reddy College of Engineering &amp; Technology</h4>
+                  <p>B.Tech (CSE) &bull; CGPA: 8.91</p>
                 </div>
-                <span class="date-badge">2020 – 2022</span>
+                <span class="mono-date">2026</span>
+              </div>
+              <div class="edu-row">
+                <div>
+                  <h4>Sri Chaitanya Junior Kalasala</h4>
+                  <p>Intermediate (MPC) &bull; 87.8%</p>
+                </div>
+                <span class="mono-date">2022</span>
+              </div>
+              <div class="edu-row">
+                <div>
+                  <h4>Geeta High School</h4>
+                  <p>Class X (SSC) &bull; GPA: 10/10</p>
+                </div>
+                <span class="mono-date">2020</span>
               </div>
             </div>
           </div>
         </div>
+      </section>
 
-        <!-- Certifications Strip -->
-        <div class="card certs-card reveal">
-          <h3>Certifications</h3>
-          <div class="certs-list">
-            <span class="mono-pill">CCNA: Introduction to Networks</span>
-            <span class="mono-pill">Prompt Engineering</span>
-            <span class="mono-pill">Python for Data Science</span>
-            <span class="mono-pill">HTML5</span>
-            <span class="mono-pill">SQL &amp; Relational Databases</span>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- Contact Section (2-Column: Copy Cards + Direct Form) -->
-    <section id="contact" class="section">
-      <div class="container">
-        <div class="section-head reveal">
-          <span class="eyebrow">CONTACT</span>
-          <h2 class="section-title">Get In Touch</h2>
-          <p class="section-desc">Feel free to reach out for entry-level IT opportunities or collaborations.</p>
+      <!-- Contact -->
+      <section id="contact" class="section reveal">
+        <div class="sec-title-row">
+          <span class="sec-num">05</span>
+          <h2>Get In Touch</h2>
         </div>
 
-        <div class="contact-grid">
-          <div class="contact-cards reveal">
-            <div class="card copy-card">
+        <div class="contact-strip">
+          <div class="contact-info-col">
+            <div class="copy-row">
               <div>
-                <span class="copy-label">Email</span>
-                <p class="copy-value">preethivaraganti@gmail.com</p>
+                <span class="copy-lbl">Email</span>
+                <p>preethivaraganti@gmail.com</p>
               </div>
               <button class="copy-btn" data-copy="preethivaraganti@gmail.com">Copy</button>
             </div>
-
-            <div class="card copy-card">
+            <div class="copy-row">
               <div>
-                <span class="copy-label">Phone</span>
-                <p class="copy-value">+91 99124 80304</p>
+                <span class="copy-lbl">Phone</span>
+                <p>+91 99124 80304</p>
               </div>
               <button class="copy-btn" data-copy="+919912480304">Copy</button>
             </div>
-
-            <div class="card copy-card">
+            <div class="copy-row">
               <div>
-                <span class="copy-label">LinkedIn</span>
-                <p class="copy-value">varagantipreethi485229319</p>
+                <span class="copy-lbl">LinkedIn</span>
+                <p>varagantipreethi485229319</p>
               </div>
               <a href="https://www.linkedin.com/in/varagantipreethi485229319/" target="_blank" rel="noopener noreferrer" class="copy-btn">Open &#8599;</a>
             </div>
           </div>
 
-          <form class="card contact-form reveal" id="contactForm">
-            <h3>Send a Direct Message</h3>
-            <div class="form-row">
-              <input type="text" id="senderName" placeholder="Your Name *" required />
-              <input type="email" id="senderEmail" placeholder="Your Email *" required />
-            </div>
+          <form class="msg-form" id="contactForm">
+            <input type="text" id="senderName" placeholder="Your Name *" required />
+            <input type="email" id="senderEmail" placeholder="Your Email *" required />
             <input type="text" id="senderSubject" placeholder="Subject *" required />
-            <textarea id="senderMessage" rows="4" placeholder="Write your message..." required></textarea>
-            <button type="submit" class="btn btn-primary btn-full">Send Message &rarr;</button>
+            <textarea id="senderMessage" rows="3" placeholder="Message..." required></textarea>
+            <button type="submit" class="btn btn-coral">Send Message &rarr;</button>
             <p class="form-status" id="formStatus" aria-live="polite"></p>
           </form>
         </div>
-      </div>
-    </section>
-  </main>
+      </section>
 
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <div class="footer-brand">
-        <span class="logo-badge">VP</span>
-        <span>&copy; <span id="year"></span> Varaganti Preethi.</span>
-      </div>
-      <a href="#hero" class="back-top-link">Back to Top &uarr;</a>
-    </div>
-  </footer>
-
-  <!-- Quick Search Command Palette Modal (Ctrl+K) -->
-  <div class="modal-backdrop" id="cmdModal" aria-hidden="true">
-    <div class="modal-box cmd-box" role="dialog" aria-label="Quick Search">
-      <div class="cmd-input-wrap">
-        <input type="text" id="cmdInput" placeholder="Type a command or section (e.g. projects, skills, copy email)..." autocomplete="off" />
-        <button class="modal-close" id="cmdClose" aria-label="Close">&times;</button>
-      </div>
-      <ul class="cmd-list" id="cmdList">
-        <li data-action="scroll" data-target="#about">Go to About &amp; Credentials</li>
-        <li data-action="scroll" data-target="#skills">Go to Technical Skills</li>
-        <li data-action="scroll" data-target="#projects">Go to Projects &amp; Architecture</li>
-        <li data-action="scroll" data-target="#journey">Go to Experience &amp; Education</li>
-        <li data-action="scroll" data-target="#contact">Go to Contact</li>
-        <li data-action="copy" data-copy="preethivaraganti@gmail.com">Copy Email (preethivaraganti@gmail.com)</li>
-        <li data-action="theme">Toggle Light / Dark Theme</li>
-      </ul>
-    </div>
-  </div>
-
-  <!-- Project Details Modal -->
-  <div class="modal-backdrop" id="projectModal" aria-hidden="true">
-    <div class="modal-box project-modal-box" role="dialog" aria-labelledby="pmTitle">
-      <div class="pm-header">
-        <h3 id="pmTitle">Project Title</h3>
-        <button class="modal-close" id="pmClose" aria-label="Close">&times;</button>
-      </div>
-      <p class="pm-tag" id="pmTag"></p>
-      <ul class="bullet-list" id="pmBullets"></ul>
-    </div>
+      <footer class="main-footer">
+        <p>&copy; <span id="year"></span> Varaganti Preethi. Built with clean HTML, CSS &amp; JS.</p>
+      </footer>
+    </main>
   </div>
 
   <script src="script.js"></script>
